@@ -1,0 +1,10 @@
+# nuremberg_site_manual.CogniteFile.yaml
+externalId: 'Nuremberg_MouldingLineA46_PID'
+space: 'nuremberg_sp'
+name: 'Nuremberg_MouldingLineA46_PID.pdf'
+description: 'Site manual for the Nuremberg Ice Cream Factory site.'
+mimeType: 'application/pdf'
+directory: 'files'
+tags:
+  - 'manual'
+  - 'nuremberg'
